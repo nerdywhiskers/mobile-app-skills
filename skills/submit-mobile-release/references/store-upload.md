@@ -2,6 +2,11 @@
 
 Verify provider instructions for the pinned tool version and the app's account before mutation. Where a project already has a working uploader, reuse it. Expo projects can use the official [Expo submission skill](https://github.com/expo/skills/blob/main/plugins/expo/skills/eas-app-stores/SKILL.md) or the CLI directly.
 
+## Upload without Expo
+
+- **Google Play:** Build and sign the AAB on the supported local host or CI runner, including Linux or WSL. Upload the signed AAB through Play Console or the Android Publisher API against the explicitly selected app and track. With an existing API pipeline, create an edit, upload the bundle, set the intended track and release status, and commit the edit only for the authorized operation. Verify the resulting version code and track. [Play release setup](https://support.google.com/googleplay/android-developer/answer/9859348) · [Bundle upload API](https://developers.google.com/android-publisher/api-ref/rest/v3/edits.bundles/upload) · [Play tracks](https://developers.google.com/android-publisher/tracks)
+- **Apple:** Archive and sign on a macOS runner with Xcode, then upload with Xcode or Transporter from that runner, or use the project's existing supported Apple upload integration. On Linux or WSL, the agent can trigger the trusted macOS job once authorized and verify the returned build in App Store Connect. Record the source commit, artifact digest where available, and Apple's build ID. Apply the TestFlight distribution and review checks below. [Xcode host requirements](https://developer.apple.com/xcode/system-requirements/) · [Apple upload options](https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/)
+
 ## Google Play
 
 - Check the existing app record, package ID, signed Android App Bundle, upload-key lineage and scoped Play credential. Confirm the actual Play track ID and the intended release status. A draft upload and a version available to testers are distinct. For first-time setup follow the current Play and Expo instructions and check account-specific closed testing eligibility. [Expo Android upload](https://docs.expo.dev/submit/android/) · [Play testing eligibility](https://support.google.com/googleplay/android-developer/answer/14151465)

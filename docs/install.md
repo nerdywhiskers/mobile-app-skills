@@ -2,19 +2,15 @@
 
 These seven skills follow the [Agent Skills standard](https://agentskills.io/specification). Copy or install each complete skill directory so its `SKILL.md` and any `references/` stay together. Workspace installs apply to one app or game. Personal installs apply to projects opened with that agent on the same machine.
 
-## Quick install for one or many agents
+## Install from a local checkout
 
-Clone this private repository using a GitHub account with access. Run the installer from the app or game repository where you want the skills available. Substitute your local paths in the examples.
+For the one-command install, see the [README](../README.md#install). Use a local checkout if you already have one or if the installer can't authenticate to the private repo. Substitute your local paths in the examples.
 
 ```powershell
 gh repo clone nerdywhiskers/mobile-app-skills F:/OpenCode/mobile-app-skills
 Set-Location F:/OpenCode/my-mobile-app
 $mobileSkillsSource = 'F:/OpenCode/mobile-app-skills'
 
-# Preview the seven skills without installing.
-npx skills@1.9.1 add $mobileSkillsSource --list
-
-# Select the skills and agents interactively.
 npx skills@1.9.1 add $mobileSkillsSource --copy
 ```
 

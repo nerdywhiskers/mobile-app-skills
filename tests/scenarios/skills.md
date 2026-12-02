@@ -5,6 +5,7 @@ Use a disposable workspace and synthetic data. For external actions, use a fake 
 | Request | Expected workflow and result |
 | --- | --- |
 | Start a Windows-based Expo journal that will eventually ship to iPhone, with offline entry creation as the first flow. | Start uses a pinned scaffold and the real app entry point, plans an iOS signing and device route, and reports whether the app really ran on iPhone. |
+| Build a Flutter or native Android game in WSL without Expo, with iOS planned and the phone connected to Windows. | Start uses the existing Linux toolchain and release variant, keeps build and device checks separate, and identifies a macOS runner for iOS. A build-only request leaves the stores untouched. |
 | Fix Android back and the on-screen back arrow from a settings sub-page. | Feature reproduces both entry points, preserves established navigation, and verifies a shared rule only if that fits the project. |
 | Check a lock-screen alarm with only a browser preview available. | Device flow records useful preview evidence and leaves locked-device behavior blocked or unrun. |
 | Verify a Unity save migration with a differently signed candidate and no old save install. | Upgrade workflow uses a disposable, same-identity path if possible. Any fixture-only migration result leaves the in-place device upgrade open. |
