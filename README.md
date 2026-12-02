@@ -1,6 +1,6 @@
 # Mobile App Skills
 
-Seven portable Agent Skills for taking a mobile app or game from initial setup to a verified release.
+Eight portable Agent Skills for taking a mobile app or game from initial setup to a verified release, plus release automation.
 
 ## Install
 
@@ -12,7 +12,7 @@ npx skills@1.9.1 add nerdywhiskers/mobile-app-skills --copy
 
 Select the skills and agents you use, then open a fresh agent session in the project. Add `--global` to install for your user across projects.
 
-To install all seven and target every supported agent without prompts, run:
+To install all eight and target every supported agent without prompts, run:
 
 ```sh
 npx skills@1.9.1 add nerdywhiskers/mobile-app-skills --all --copy
@@ -31,6 +31,7 @@ Check the installer summary for skipped agents. If the installer can't access th
 | [Review mobile security](skills/review-mobile-security/SKILL.md) | Defensive source, configuration, and release-artifact review |
 | [Prepare store review](skills/prepare-store-review/SKILL.md) | Store listings, reviewer instructions, and privacy evidence |
 | [Submit a mobile release](skills/submit-mobile-release/SKILL.md) | Exact-build upload, TestFlight or Play testing, review, and release |
+| [Automate store releases](skills/automate-store-releases/SKILL.md) | Agent or CI that uploads, rolls out, and monitors releases on Google Play |
 
 For projects using native Android, React Native, Flutter, or a game engine, see [Linux and WSL builds without Expo](skills/start-mobile-app/references/linux-wsl-builds.md) and [direct store upload without Expo](skills/submit-mobile-release/references/store-upload.md#upload-without-expo).
 
