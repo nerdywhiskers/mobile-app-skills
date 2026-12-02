@@ -31,7 +31,7 @@ Check the installer summary for skipped agents. If the installer can't access th
 | [Review mobile security](skills/review-mobile-security/SKILL.md) | Defensive source, configuration, and release-artifact review |
 | [Prepare store review](skills/prepare-store-review/SKILL.md) | Store listings, reviewer instructions, and privacy evidence |
 | [Submit a mobile release](skills/submit-mobile-release/SKILL.md) | Exact-build upload, TestFlight or Play testing, review, and release |
-| [Automate store releases](skills/automate-store-releases/SKILL.md) | Agent or CI that uploads, rolls out, and monitors releases on Google Play |
+| [Automate store releases](skills/automate-store-releases/SKILL.md) | Agent or CI that uploads, rolls out, and monitors releases on Google Play or Apple App Store |
 
 For projects using native Android, React Native, Flutter, or a game engine, see [Linux and WSL builds without Expo](skills/start-mobile-app/references/linux-wsl-builds.md) and [direct store upload without Expo](skills/submit-mobile-release/references/store-upload.md#upload-without-expo).
 
