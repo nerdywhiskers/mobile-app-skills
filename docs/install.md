@@ -1,10 +1,10 @@
 # Install Mobile App Skills
 
-These seven skills follow the [Agent Skills standard](https://agentskills.io/specification). Copy or install each complete skill directory so its `SKILL.md` and any `references/` stay together. Workspace installs apply to one app or game. Personal installs apply to projects opened with that agent on the same machine.
+These eight skills follow the [Agent Skills standard](https://agentskills.io/specification). Copy or install each complete skill directory so its `SKILL.md` and any `references/` stay together. Workspace installs apply to one app or game. Personal installs apply to projects opened with that agent on the same machine.
 
 ## Install from a local checkout
 
-For the one-command install, see the [README](../README.md#install). Use a local checkout if you already have one or if the installer can't authenticate to the private repo. Substitute your local paths in the examples.
+For the one-command install, see the [README](../README.md#install). Use a local checkout if you already have one or if the installer can't authenticate to the repository. Substitute your local paths in the examples.
 
 ```powershell
 gh repo clone nerdywhiskers/mobile-app-skills F:/OpenCode/mobile-app-skills
@@ -19,10 +19,10 @@ The installer requires Node.js 22.20 or later. On macOS or Linux, use the same `
 Choose one of these alternatives if you already know the scope:
 
 ```powershell
-# All seven skills for selected agents in this project.
+# All eight skills for selected agents in this project.
 npx skills@1.9.1 add $mobileSkillsSource --skill '*' -a codex claude-code opencode --copy
 
-# All seven skills, targeting every supported agent without prompts.
+# All eight skills, targeting every supported agent without prompts.
 npx skills@1.9.1 add $mobileSkillsSource --all --copy
 
 # One skill available to Codex across local projects.
@@ -33,7 +33,7 @@ The `--all` command targets the installer's full agent list and can skip tools w
 
 ## Manual installation
 
-In the destination below, place the skill folder directly under the skills root. For example, Codex should find `.agents/skills/submit-mobile-release/SKILL.md` and `.agents/skills/submit-mobile-release/references/store-upload.md` in your app project. To install all seven manually, copy the seven child folders from this repo's `skills/` directory into the chosen root.
+In the destination below, place the skill folder directly under the skills root. For example, Codex should find `.agents/skills/submit-mobile-release/SKILL.md` and `.agents/skills/submit-mobile-release/references/store-upload.md` in your app project. To install all eight manually, copy the eight child folders from this repo's `skills/` directory into the chosen root.
 
 | Agent | Workspace root | Personal root | Documentation |
 | --- | --- | --- | --- |
